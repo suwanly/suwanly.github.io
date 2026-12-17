@@ -9,6 +9,12 @@ permalink: /news/
 ## 📰 News & Updates
 ---
 
+**[2026.12]** 🎙️ **Life as an AI Researcher** — I appeared as a guest on a talk show hosted by the **Seoul Future Foundation** to share my experience as an AI researcher.
+
+▶️ Watch on YouTube · [Ep. 1 — Meet the AI Seoul Tech Researchers](https://www.youtube.com/watch?v=zip6OVHMq9Y) · [Ep. 2 — Life as a Researcher in the Age of AI](https://www.youtube.com/watch?v=2SpUj6QUDQ8)
+
+---
+
 **[2026.12]** 🌏 **NeurIPS 2026** — Suwan will be attending NeurIPS 2026 to present *Localizing Input Uncertainty Quantification for Large Language Models via Shapley Values*.
 
 ---
